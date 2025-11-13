@@ -1,0 +1,22 @@
+div{
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 10px;
+    height: 100px;
+    width: 100px;
+}
+.box1{
+  background-color: aquamarine;
+}
+
+.box2{
+  background-color: rgb(242, 255, 127);
+}
+
+.box3{
+  background-color: rgb(255, 127, 227);
+}
+
+.box4{
+  background-color: rgb(45, 117, 139);
+}
